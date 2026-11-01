@@ -1,10 +1,9 @@
 {
- "nb": 20,
+ "nb": 10,
  "lam_frac": 0.002,
- "smooth": 4,
+ "smooth": 13,
  "by_market": true,
  "pillars": [
-  "macro",
   "trend",
   "momentum",
   "season",
