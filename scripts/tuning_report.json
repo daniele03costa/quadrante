@@ -1,42 +1,43 @@
 {
- "date": "2026-12-01",
+ "date": "2027-01-01",
  "demo": false,
  "best": {
   "cfg": {
-   "nb": 10,
+   "nb": 20,
    "lam_frac": 0.002,
    "smooth": 4,
    "by_market": true,
    "pillars": [
+    "macro",
     "trend",
     "momentum",
     "season",
     "risk"
    ]
   },
-  "why": "senza pilastro macro",
+  "why": "nb = 20",
   "metrics": {
    "selezione": {
-    "ic": 0.0109,
-    "ic_ir": 0.109,
-    "spread": 0.004,
-    "hit80": 0.505,
-    "mono": 0.842,
-    "weeks": 766
+    "ic": 0.0121,
+    "ic_ir": 0.132,
+    "spread": 0.0052,
+    "hit80": 0.509,
+    "mono": 0.988,
+    "weeks": 770
    },
    "verifica": {
-    "ic": 0.0622,
-    "ic_ir": 0.842,
-    "spread": 0.0261,
-    "hit80": 0.549,
-    "mono": 1.0,
+    "ic": 0.0562,
+    "ic_ir": 0.76,
+    "spread": 0.0231,
+    "hit80": 0.542,
+    "mono": 0.964,
     "weeks": 157
    },
-   "calib_err": 0.032,
-   "turnover": 5.15
+   "calib_err": 0.0319,
+   "turnover": 5.17
   },
-  "objective": 0.0016,
-  "sec": 43
+  "objective": 0.00306,
+  "sec": 41
  },
  "tried": [
   {
@@ -56,26 +57,26 @@
    "why": "configurazione iniziale",
    "metrics": {
     "selezione": {
-     "ic": -0.0049,
-     "ic_ir": -0.042,
-     "spread": 0.0016,
-     "hit80": 0.492,
-     "mono": 0.274,
-     "weeks": 766
+     "ic": -0.0007,
+     "ic_ir": -0.006,
+     "spread": 0.0034,
+     "hit80": 0.501,
+     "mono": 0.552,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.064,
-     "ic_ir": 0.893,
-     "spread": 0.0263,
-     "hit80": 0.551,
-     "mono": 0.988,
+     "ic": 0.0552,
+     "ic_ir": 0.791,
+     "spread": 0.024,
+     "hit80": 0.548,
+     "mono": 0.952,
      "weeks": 157
     },
-    "calib_err": 0.036,
-    "turnover": 4.98
+    "calib_err": 0.0304,
+    "turnover": 4.73
    },
-   "objective": -0.01446,
-   "sec": 36
+   "objective": -0.00931,
+   "sec": 33
   },
   {
    "cfg": {
@@ -94,26 +95,26 @@
    "why": "un modello per ogni mercato",
    "metrics": {
     "selezione": {
-     "ic": 0.0083,
-     "ic_ir": 0.086,
-     "spread": 0.003,
-     "hit80": 0.502,
-     "mono": 0.661,
-     "weeks": 766
+     "ic": 0.0085,
+     "ic_ir": 0.09,
+     "spread": 0.0038,
+     "hit80": 0.507,
+     "mono": 0.927,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0619,
-     "ic_ir": 0.863,
-     "spread": 0.0248,
-     "hit80": 0.548,
-     "mono": 0.988,
+     "ic": 0.057,
+     "ic_ir": 0.747,
+     "spread": 0.0234,
+     "hit80": 0.544,
+     "mono": 0.952,
      "weeks": 157
     },
-    "calib_err": 0.0349,
-    "turnover": 4.9
+    "calib_err": 0.0319,
+    "turnover": 5.0
    },
-   "objective": -0.00075,
-   "sec": 43
+   "objective": -0.00055,
+   "sec": 41
   },
   {
    "cfg": {
@@ -132,26 +133,26 @@
    "why": "smooth = 1",
    "metrics": {
     "selezione": {
-     "ic": 0.0089,
-     "ic_ir": 0.098,
-     "spread": 0.0033,
-     "hit80": 0.501,
-     "mono": 0.636,
-     "weeks": 766
+     "ic": 0.0101,
+     "ic_ir": 0.113,
+     "spread": 0.0041,
+     "hit80": 0.506,
+     "mono": 0.952,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0621,
-     "ic_ir": 0.898,
-     "spread": 0.0253,
-     "hit80": 0.547,
+     "ic": 0.0575,
+     "ic_ir": 0.789,
+     "spread": 0.0243,
+     "hit80": 0.543,
      "mono": 1.0,
      "weeks": 157
     },
-    "calib_err": 0.033,
-    "turnover": 10.78
+    "calib_err": 0.0304,
+    "turnover": 11.22
    },
-   "objective": -0.01184,
-   "sec": 43
+   "objective": -0.01132,
+   "sec": 40
   },
   {
    "cfg": {
@@ -170,26 +171,26 @@
    "why": "smooth = 8",
    "metrics": {
     "selezione": {
-     "ic": 0.0069,
-     "ic_ir": 0.07,
-     "spread": 0.0026,
-     "hit80": 0.501,
-     "mono": 0.697,
-     "weeks": 766
+     "ic": 0.0065,
+     "ic_ir": 0.066,
+     "spread": 0.0031,
+     "hit80": 0.506,
+     "mono": 0.855,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0604,
-     "ic_ir": 0.856,
-     "spread": 0.0237,
-     "hit80": 0.547,
+     "ic": 0.0555,
+     "ic_ir": 0.725,
+     "spread": 0.0223,
+     "hit80": 0.542,
      "mono": 0.952,
      "weeks": 157
     },
-    "calib_err": 0.0357,
-    "turnover": 3.25
+    "calib_err": 0.0328,
+    "turnover": 3.27
    },
-   "objective": 0.00105,
-   "sec": 43
+   "objective": 0.00073,
+   "sec": 41
   },
   {
    "cfg": {
@@ -208,26 +209,26 @@
    "why": "smooth = 13",
    "metrics": {
     "selezione": {
-     "ic": 0.0055,
-     "ic_ir": 0.055,
-     "spread": 0.0022,
-     "hit80": 0.501,
-     "mono": 0.709,
-     "weeks": 766
+     "ic": 0.0044,
+     "ic_ir": 0.044,
+     "spread": 0.0024,
+     "hit80": 0.505,
+     "mono": 0.842,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0591,
-     "ic_ir": 0.862,
-     "spread": 0.0228,
-     "hit80": 0.546,
-     "mono": 0.952,
+     "ic": 0.0544,
+     "ic_ir": 0.719,
+     "spread": 0.0217,
+     "hit80": 0.542,
+     "mono": 0.915,
      "weeks": 157
     },
-    "calib_err": 0.0366,
+    "calib_err": 0.0336,
     "turnover": 2.44
    },
-   "objective": 0.00117,
-   "sec": 43
+   "objective": 0.00012,
+   "sec": 41
   },
   {
    "cfg": {
@@ -246,26 +247,26 @@
    "why": "nb = 5",
    "metrics": {
     "selezione": {
-     "ic": 0.0062,
-     "ic_ir": 0.062,
-     "spread": 0.0026,
-     "hit80": 0.502,
-     "mono": 0.77,
-     "weeks": 766
+     "ic": 0.0063,
+     "ic_ir": 0.061,
+     "spread": 0.0023,
+     "hit80": 0.506,
+     "mono": 0.809,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0604,
-     "ic_ir": 0.902,
-     "spread": 0.0249,
-     "hit80": 0.552,
+     "ic": 0.0518,
+     "ic_ir": 0.759,
+     "spread": 0.0227,
+     "hit80": 0.546,
      "mono": 0.988,
      "weeks": 157
     },
-    "calib_err": 0.0321,
-    "turnover": 4.81
+    "calib_err": 0.0272,
+    "turnover": 4.84
    },
-   "objective": -0.00277,
-   "sec": 43
+   "objective": -0.0028,
+   "sec": 41
   },
   {
    "cfg": {
@@ -284,30 +285,30 @@
    "why": "nb = 20",
    "metrics": {
     "selezione": {
-     "ic": 0.0098,
-     "ic_ir": 0.105,
-     "spread": 0.0036,
-     "hit80": 0.502,
-     "mono": 0.721,
-     "weeks": 766
+     "ic": 0.0121,
+     "ic_ir": 0.132,
+     "spread": 0.0052,
+     "hit80": 0.509,
+     "mono": 0.988,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0604,
-     "ic_ir": 0.88,
-     "spread": 0.0234,
-     "hit80": 0.546,
-     "mono": 0.952,
+     "ic": 0.0562,
+     "ic_ir": 0.76,
+     "spread": 0.0231,
+     "hit80": 0.542,
+     "mono": 0.964,
      "weeks": 157
     },
-    "calib_err": 0.0353,
-    "turnover": 5.14
+    "calib_err": 0.0319,
+    "turnover": 5.17
    },
-   "objective": 0.00042,
-   "sec": 45
+   "objective": 0.00306,
+   "sec": 41
   },
   {
    "cfg": {
-    "nb": 10,
+    "nb": 20,
     "lam_frac": 0.0005,
     "smooth": 4,
     "by_market": true,
@@ -322,30 +323,30 @@
    "why": "lam_frac = 0.0005",
    "metrics": {
     "selezione": {
-     "ic": 0.0083,
-     "ic_ir": 0.087,
-     "spread": 0.003,
-     "hit80": 0.502,
-     "mono": 0.661,
-     "weeks": 766
+     "ic": 0.0121,
+     "ic_ir": 0.134,
+     "spread": 0.0051,
+     "hit80": 0.509,
+     "mono": 0.988,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0619,
-     "ic_ir": 0.863,
-     "spread": 0.0248,
-     "hit80": 0.547,
-     "mono": 0.988,
+     "ic": 0.0562,
+     "ic_ir": 0.757,
+     "spread": 0.023,
+     "hit80": 0.541,
+     "mono": 0.964,
      "weeks": 157
     },
-    "calib_err": 0.035,
-    "turnover": 4.9
+    "calib_err": 0.0319,
+    "turnover": 5.18
    },
-   "objective": -0.00075,
-   "sec": 44
+   "objective": 0.00302,
+   "sec": 40
   },
   {
    "cfg": {
-    "nb": 10,
+    "nb": 20,
     "lam_frac": 0.01,
     "smooth": 4,
     "by_market": true,
@@ -360,30 +361,30 @@
    "why": "lam_frac = 0.01",
    "metrics": {
     "selezione": {
-     "ic": 0.0081,
-     "ic_ir": 0.083,
-     "spread": 0.003,
-     "hit80": 0.502,
-     "mono": 0.697,
-     "weeks": 766
+     "ic": 0.0122,
+     "ic_ir": 0.129,
+     "spread": 0.0052,
+     "hit80": 0.509,
+     "mono": 0.988,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0615,
-     "ic_ir": 0.863,
-     "spread": 0.0247,
-     "hit80": 0.548,
-     "mono": 0.988,
+     "ic": 0.0561,
+     "ic_ir": 0.771,
+     "spread": 0.0232,
+     "hit80": 0.542,
+     "mono": 0.964,
      "weeks": 157
     },
-    "calib_err": 0.0348,
-    "turnover": 4.9
+    "calib_err": 0.0322,
+    "turnover": 5.15
    },
-   "objective": -0.00095,
-   "sec": 43
+   "objective": 0.0032,
+   "sec": 38
   },
   {
    "cfg": {
-    "nb": 10,
+    "nb": 20,
     "lam_frac": 0.05,
     "smooth": 4,
     "by_market": true,
@@ -398,30 +399,30 @@
    "why": "lam_frac = 0.05",
    "metrics": {
     "selezione": {
-     "ic": 0.0075,
-     "ic_ir": 0.076,
-     "spread": 0.0028,
-     "hit80": 0.502,
-     "mono": 0.758,
-     "weeks": 766
+     "ic": 0.0128,
+     "ic_ir": 0.13,
+     "spread": 0.0052,
+     "hit80": 0.51,
+     "mono": 0.976,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.06,
-     "ic_ir": 0.861,
-     "spread": 0.0244,
-     "hit80": 0.55,
-     "mono": 0.976,
+     "ic": 0.0545,
+     "ic_ir": 0.795,
+     "spread": 0.0229,
+     "hit80": 0.543,
+     "mono": 0.988,
      "weeks": 157
     },
-    "calib_err": 0.0337,
-    "turnover": 4.88
+    "calib_err": 0.0301,
+    "turnover": 5.08
    },
-   "objective": -0.00156,
-   "sec": 43
+   "objective": 0.00394,
+   "sec": 38
   },
   {
    "cfg": {
-    "nb": 10,
+    "nb": 20,
     "lam_frac": 0.002,
     "smooth": 4,
     "by_market": true,
@@ -435,34 +436,35 @@
    "why": "senza pilastro macro",
    "metrics": {
     "selezione": {
-     "ic": 0.0109,
-     "ic_ir": 0.109,
-     "spread": 0.004,
-     "hit80": 0.505,
-     "mono": 0.842,
-     "weeks": 766
+     "ic": 0.0132,
+     "ic_ir": 0.138,
+     "spread": 0.005,
+     "hit80": 0.508,
+     "mono": 0.915,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0622,
-     "ic_ir": 0.842,
-     "spread": 0.0261,
-     "hit80": 0.549,
-     "mono": 1.0,
+     "ic": 0.0597,
+     "ic_ir": 0.775,
+     "spread": 0.0255,
+     "hit80": 0.546,
+     "mono": 0.964,
      "weeks": 157
     },
-    "calib_err": 0.032,
-    "turnover": 5.15
+    "calib_err": 0.0317,
+    "turnover": 5.39
    },
-   "objective": 0.0016,
-   "sec": 43
+   "objective": 0.00367,
+   "sec": 37
   },
   {
    "cfg": {
-    "nb": 10,
+    "nb": 20,
     "lam_frac": 0.002,
     "smooth": 4,
     "by_market": true,
     "pillars": [
+     "macro",
      "momentum",
      "season",
      "risk"
@@ -471,34 +473,35 @@
    "why": "senza pilastro trend",
    "metrics": {
     "selezione": {
-     "ic": 0.0026,
-     "ic_ir": 0.026,
-     "spread": 0.0005,
-     "hit80": 0.502,
-     "mono": 0.733,
-     "weeks": 766
+     "ic": 0.0075,
+     "ic_ir": 0.085,
+     "spread": 0.0026,
+     "hit80": 0.507,
+     "mono": 0.915,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0418,
-     "ic_ir": 0.656,
-     "spread": 0.016,
-     "hit80": 0.541,
-     "mono": 0.927,
+     "ic": 0.0394,
+     "ic_ir": 0.7,
+     "spread": 0.0154,
+     "hit80": 0.535,
+     "mono": 0.964,
      "weeks": 157
     },
-    "calib_err": 0.028,
-    "turnover": 6.76
+    "calib_err": 0.0274,
+    "turnover": 5.75
    },
-   "objective": -0.01079,
-   "sec": 43
+   "objective": -0.00335,
+   "sec": 37
   },
   {
    "cfg": {
-    "nb": 10,
+    "nb": 20,
     "lam_frac": 0.002,
     "smooth": 4,
     "by_market": true,
     "pillars": [
+     "macro",
      "trend",
      "season",
      "risk"
@@ -507,34 +510,35 @@
    "why": "senza pilastro momentum",
    "metrics": {
     "selezione": {
-     "ic": 0.0096,
-     "ic_ir": 0.094,
-     "spread": 0.0043,
-     "hit80": 0.506,
-     "mono": 0.903,
-     "weeks": 766
+     "ic": 0.0114,
+     "ic_ir": 0.124,
+     "spread": 0.0052,
+     "hit80": 0.509,
+     "mono": 0.976,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0626,
-     "ic_ir": 0.913,
-     "spread": 0.0261,
-     "hit80": 0.549,
-     "mono": 0.988,
+     "ic": 0.0569,
+     "ic_ir": 0.827,
+     "spread": 0.0236,
+     "hit80": 0.542,
+     "mono": 1.0,
      "weeks": 157
     },
-    "calib_err": 0.0348,
-    "turnover": 4.35
+    "calib_err": 0.0329,
+    "turnover": 4.64
    },
-   "objective": 0.00197,
-   "sec": 43
+   "objective": 0.00342,
+   "sec": 39
   },
   {
    "cfg": {
-    "nb": 10,
+    "nb": 20,
     "lam_frac": 0.002,
     "smooth": 4,
     "by_market": true,
     "pillars": [
+     "macro",
      "trend",
      "momentum",
      "risk"
@@ -543,34 +547,35 @@
    "why": "senza pilastro season",
    "metrics": {
     "selezione": {
-     "ic": 0.008,
-     "ic_ir": 0.078,
-     "spread": 0.0043,
-     "hit80": 0.503,
-     "mono": 0.697,
-     "weeks": 766
+     "ic": 0.0102,
+     "ic_ir": 0.109,
+     "spread": 0.0053,
+     "hit80": 0.508,
+     "mono": 0.988,
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0654,
-     "ic_ir": 0.865,
-     "spread": 0.0276,
-     "hit80": 0.558,
-     "mono": 1.0,
+     "ic": 0.0594,
+     "ic_ir": 0.781,
+     "spread": 0.0245,
+     "hit80": 0.545,
+     "mono": 0.952,
      "weeks": 157
     },
-    "calib_err": 0.0347,
-    "turnover": 4.88
+    "calib_err": 0.035,
+    "turnover": 4.82
    },
-   "objective": -0.00068,
-   "sec": 43
+   "objective": 0.00188,
+   "sec": 37
   },
   {
    "cfg": {
-    "nb": 10,
+    "nb": 20,
     "lam_frac": 0.002,
     "smooth": 4,
     "by_market": true,
     "pillars": [
+     "macro",
      "trend",
      "momentum",
      "season"
@@ -579,26 +584,26 @@
    "why": "senza pilastro risk",
    "metrics": {
     "selezione": {
-     "ic": 0.0236,
-     "ic_ir": 0.282,
-     "spread": 0.0072,
-     "hit80": 0.513,
+     "ic": 0.0187,
+     "ic_ir": 0.232,
+     "spread": 0.0067,
+     "hit80": 0.514,
      "mono": 0.988,
-     "weeks": 766
+     "weeks": 770
     },
     "verifica": {
-     "ic": 0.0453,
-     "ic_ir": 0.69,
-     "spread": 0.0203,
-     "hit80": 0.526,
+     "ic": 0.0452,
+     "ic_ir": 0.667,
+     "spread": 0.0194,
+     "hit80": 0.535,
      "mono": 1.0,
      "weeks": 157
     },
-    "calib_err": 0.0095,
-    "turnover": 5.76
+    "calib_err": 0.0153,
+    "turnover": 5.37
    },
-   "objective": 0.01388,
-   "sec": 43
+   "objective": 0.00963,
+   "sec": 37
   }
  ]
 }
